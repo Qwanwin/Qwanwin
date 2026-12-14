@@ -14,7 +14,7 @@ App protection · runtime hooking · reverse engineering
 
 ## Currently building
 
-**REark** — an offline Android APK protector (private repo). Native DEX interpreter (VMP), environment guards, guard-bound DEX decryption keys, and tamper-evident integrity checks. No server, no account, everything runs on-device.
+**REark** — an offline Android APK protector. Native DEX interpreter (VMP), environment guards, guard-bound DEX decryption keys, and tamper-evident integrity checks.
 
 ## Featured projects
 
